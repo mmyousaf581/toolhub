@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ToolHub — 30+ Free Online Tools | Image Editor, PDF Tools, Calculators & More</title>
+<meta name="description" content="ToolHub offers 30+ free online tools: image editor, image compressor, PDF merge & split, QR code generator, password generator, word counter, BMI calculator, JSON formatter, color palette, typing test and more. Fast, free, no sign-up.">
+<meta name="keywords" content="free online tools, image editor online, image compressor, pdf merge, pdf split, qr code generator, password generator, word counter, bmi calculator, json formatter, color palette generator, typing speed test, online calculator, text tools, converter tools">
+<meta name="robots" content="index, follow">
+<meta name="author" content="ToolHub">
+<meta name="theme-color" content="#12082e">
+<link rel="canonical" href="https://mmyousaf581.github.io/toolhub/">
+<meta property="og:title" content="ToolHub — 30+ Free Online Tools">
+<meta property="og:description" content="Image editor, PDF tools, QR generator, calculators, text tools and more — 100% free, no sign-up, works in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mmyousaf581.github.io/toolhub/">
+<meta property="og:site_name" content="ToolHub">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ToolHub — 30+ Free Online Tools">
+<meta name="twitter:description" content="Free online tools for images, PDF, text, calculations and coding. No sign-up needed.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛠️</text></svg>">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"ToolHub","url":"https://mmyousaf581.github.io/toolhub/","description":"30+ free online tools: image editor, PDF merge and split, QR code generator, password generator, calculators, text and developer tools.","potentialAction":{"@type":"SearchAction","target":"https://mmyousaf581.github.io/toolhub/?q={search_term_string}","query-input":"required name=search_term_string"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Are ToolHub tools really free?","acceptedAnswer":{"@type":"Answer","text":"Yes, every tool on ToolHub is 100% free with no sign-up and no limits."}},
+{"@type":"Question","name":"Are my files uploaded to a server?","acceptedAnswer":{"@type":"Answer","text":"No. Tools run directly in your browser, so your images, PDFs and text stay on your device."}},
+{"@type":"Question","name":"What tools does ToolHub offer?","acceptedAnswer":{"@type":"Answer","text":"Image editor and compressor, PDF merge/split/images-to-PDF, QR code and password generators, word counter, BMI and EMI calculators, JSON formatter, regex tester, typing speed test and many more."}}]}
+</script>
+<!-- Google AdSense: paste your AdSense script here after approval
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+-->
+<script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#12082e;--card:rgba(255,255,255,.06);--text:#fff;--muted:#cfc4ff;--pink:#ff2e9a;--orange:#ff9100;--cyan:#00e5ff;--green:#00e676;--purple:#7c4dff;--gold:#ffc107}
+body{font-family:'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--text);min-height:100vh;
+background:radial-gradient(900px 480px at 15% -80px,rgba(255,46,154,.45),transparent 60%),radial-gradient(900px 480px at 85% -80px,rgba(0,229,255,.4),transparent 60%),radial-gradient(800px 500px at 50% 110%,rgba(124,77,255,.35),transparent 60%),linear-gradient(180deg,#1b0b45,#12082e)}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
+background:radial-gradient(420px 420px at 8% 18%,rgba(255,46,154,.26),transparent 65%),radial-gradient(460px 460px at 92% 12%,rgba(0,229,255,.24),transparent 65%),radial-gradient(520px 520px at 50% 88%,rgba(124,77,255,.28),transparent 65%),radial-gradient(300px 300px at 78% 62%,rgba(255,193,7,.18),transparent 65%),radial-gradient(300px 300px at 18% 72%,rgba(0,230,118,.18),transparent 65%);
+animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translateY(-14px) scale(1)}to{transform:translateY(18px) scale(1.05)}}
+header,section,main,footer,nav,.ad-slot{position:relative;z-index:1}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:50;background:rgba(18,8,46,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.12)}
+.nav{max-width:1300px;margin:auto;display:flex;align-items:center;gap:18px;padding:14px 20px;flex-wrap:wrap}
+.logo{font-size:28px;font-weight:900;filter:drop-shadow(0 4px 18px rgba(255,46,154,.45))}
+.logo span{background:linear-gradient(90deg,#ff2e9a,#ff9100,#ffee58,#00e676,#00e5ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.search{flex:1;min-width:220px;display:flex;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:999px;overflow:hidden;box-shadow:0 0 0 2px rgba(255,46,154,.3),0 10px 30px rgba(0,0,0,.35)}
+.search input{flex:1;background:none;border:none;outline:none;color:#fff;padding:12px 18px;font-size:15px}
+.search input::placeholder{color:#b7a9e8}
+.search button{background:linear-gradient(90deg,#ff2e9a,#ff9100);border:none;color:#fff;padding:0 24px;font-weight:800;cursor:pointer}
+.hero{max-width:1300px;margin:auto;padding:46px 20px 8px;text-align:center}
+.hero h1{font-size:clamp(32px,5.4vw,58px);font-weight:900;line-height:1.12;text-shadow:0 6px 40px rgba(255,46,154,.35)}
+.grad{background:linear-gradient(90deg,#ff2e9a,#ff9100,#ffee58,#00e676,#00e5ff,#7c4dff,#ff2e9a);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rainbow 6s linear infinite}
+@keyframes rainbow{to{background-position:200% 0}}
+.hero p{color:var(--muted);margin:14px auto 4px;max-width:760px;font-size:17px;line-height:1.6}
+.stats{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:24px 0 6px}
+.stat{background:rgba(255,255,255,.07);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:14px 28px;box-shadow:0 12px 34px rgba(0,0,0,.35)}
+.stat b{font-size:24px;display:block;background:linear-gradient(90deg,#00e5ff,#00e676);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat small{color:var(--muted)}
+.cats{max-width:1300px;margin:20px auto 0;padding:0 20px;display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.cat{border:none;color:#fff;padding:10px 20px;border-radius:999px;cursor:pointer;font-size:14px;font-weight:800;text-shadow:0 1px 3px rgba(0,0,0,.35);box-shadow:0 8px 22px rgba(0,0,0,.35);transition:.2s}
+.cat:hover{transform:translateY(-2px) scale(1.05)}
+.cat.active{outline:3px solid #fff;outline-offset:2px;transform:scale(1.06)}
+.ad-slot{max-width:970px;margin:28px auto 0;padding:0 20px}
+.ad-box{border:1.5px dashed rgba(255,255,255,.3);border-radius:14px;min-height:100px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13px;background:rgba(255,255,255,.04);text-align:center;padding:12px}
+main{max-width:1300px;margin:auto;padding:28px 20px 6px}
+.sec-title{font-size:25px;font-weight:800;margin:10px 0 16px;text-shadow:0 4px 24px rgba(0,229,255,.35)}
+.sec-title span{color:var(--cyan)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:18px}
+.card{background:var(--card);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:22px;cursor:pointer;transition:.22s;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.card:hover{transform:translateY(-6px) scale(1.02);border-color:#ff2e9a;box-shadow:0 16px 38px rgba(255,46,154,.4),0 0 0 2px rgba(0,229,255,.35)}
+.card .icon{font-size:38px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:7px}
+.card p{color:var(--muted);font-size:13.5px;line-height:1.55}
+.badge{display:inline-block;margin-top:12px;background:linear-gradient(90deg,#7c4dff,#00b0ff);color:#fff;font-size:11px;font-weight:800;padding:4px 11px;border-radius:999px}
+.tool{background:var(--card);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.15);border-radius:22px;padding:28px;margin:26px 0;box-shadow:0 14px 40px rgba(0,0,0,.4);scroll-margin-top:92px}
+.tool h2{font-size:24px;margin-bottom:6px}
+.tool .sub{color:var(--muted);font-size:14.5px;margin-bottom:18px;line-height:1.6}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:10px 0}
+label{font-size:14px;color:var(--muted);font-weight:600}
+input[type=text],input[type=number],input[type=date],input[type=color],select,textarea{background:rgba(10,6,32,.65);border:1px solid rgba(255,255,255,.22);border-radius:12px;color:#fff;padding:11px 14px;font-size:15px;outline:none;font-family:inherit}
+input:focus,select:focus,textarea:focus{border-color:var(--cyan);box-shadow:0 0 0 2px rgba(0,229,255,.3)}
+textarea{width:100%;min-height:110px;resize:vertical;line-height:1.6}
+input[type=range]{accent-color:#ff2e9a;width:190px}
+input[type=file]{color:var(--muted);font-size:14px}
+.btn{background:linear-gradient(90deg,#ff2e9a,#ff9100);border:none;color:#fff;padding:12px 26px;border-radius:999px;font-weight:800;cursor:pointer;font-size:15px;box-shadow:0 10px 26px rgba(255,145,0,.4);transition:.2s}
+.btn:hover{transform:translateY(-2px) scale(1.03)}
+.btn.alt{background:linear-gradient(90deg,#7c4dff,#00b0ff);box-shadow:0 10px 26px rgba(0,176,255,.35)}
+.btn.green{background:linear-gradient(90deg,#00c853,#00bfa5);box-shadow:0 10px 26px rgba(0,200,83,.35)}
+.result{background:rgba(10,6,32,.6);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px 18px;margin-top:14px;line-height:1.75;font-size:15px;word-break:break-word;white-space:pre-wrap}
+.result b{color:var(--cyan)}
+.big{font-size:34px;font-weight:900}
+canvas.preview,img.preview{max-width:100%;border-radius:14px;margin-top:14px;border:1px solid rgba(255,255,255,.2)}
+.swatch{width:86px;height:86px;border-radius:16px;display:flex;align-items:flex-end;justify-content:center;padding:7px;font-size:11px;font-weight:800;cursor:pointer;border:1px solid rgba(255,255,255,.25);text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.meter{height:14px;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden;margin-top:10px}
+.meter div{height:100%;border-radius:999px;transition:.3s}
+.diff-add{background:rgba(0,230,118,.22);border-radius:4px;padding:0 3px}
+.diff-del{background:rgba(255,61,0,.3);border-radius:4px;padding:0 3px;text-decoration:line-through}
+.md-preview{background:rgba(10,6,32,.6);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:18px;line-height:1.7;min-height:110px}
+.md-preview h1,.md-preview h2,.md-preview h3{margin:10px 0 6px}
+.md-preview code{background:rgba(255,255,255,.14);padding:2px 7px;border-radius:6px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:760px){.two{grid-template-columns:1fr}.grid{grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:12px}.tool{padding:20px}}
+footer{margin-top:64px;border-top:1px solid rgba(255,255,255,.12);background:rgba(8,4,26,.85)}
+.foot{max-width:1300px;margin:auto;padding:38px 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:26px}
+.foot h4{margin-bottom:12px}
+.foot p,.foot a{color:var(--muted);font-size:14px;line-height:1.85;display:block}
+.foot a:hover{color:var(--cyan)}
+.copy{text-align:center;color:#8d7fc9;font-size:13px;padding:18px;border-top:1px solid rgba(255,255,255,.08)}
+.seo{max-width:1100px;margin:54px auto 0;padding:0 20px}
+.seo p{color:var(--muted);line-height:1.9;font-size:15.5px}
+.seo strong{color:#fff}
+.toast{position:fixed;bottom:26px;left:50%;transform:translateX(-50%) translateY(80px);background:linear-gradient(90deg,#00c853,#00bfa5);color:#fff;font-weight:800;padding:13px 30px;border-radius:999px;z-index:99;transition:.35s;box-shadow:0 14px 36px rgba(0,0,0,.45)}
+.toast.show{transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">🛠️ Tool<span>Hub</span></a>
+<form class="search" onsubmit="event.preventDefault();document.getElementById('grid').scrollIntoView({behavior:'smooth'})">
+<input id="q" type="search" placeholder="Search tools… image, pdf, password, calculator" oninput="renderCards()">
+<button type="submit">Search</button></form>
+</div></header>
+
+<section class="hero">
+<h1><span class="grad">30+ Free Online Tools</span><br>Fast, Beautiful &amp; Easy</h1>
+<p>Image editor, PDF tools, QR generator, calculators, text and developer tools — everything runs right in your browser. No sign-up, no uploads, 100% free.</p>
+<div class="stats">
+<div class="stat"><b>30+</b><small>Free Tools</small></div>
+<div class="stat"><b>6</b><small>Categories</small></div>
+<div class="stat"><b>100%</b><small>Free Forever</small></div>
+<div class="stat"><b>0</b><small>Sign-ups Needed</small></div>
+</div>
+</section>
+
+<nav class="cats" id="cats"></nav>
+<div class="ad-slot"><div class="ad-box">ADVERTISEMENT<br><small>Paste your Adsterra / AdSense banner code here (728×90)</small></div></div>
+
+<main>
+<h2 class="sec-title">🧰 All <span>Tools</span></h2>
+<div class="grid" id="grid"></div>
+<div id="tools"></div>
+</main>
+<script>
+/* ============ Tool catalogue + sections ============ */
+const TOOLS=[
+{id:'img-editor',icon:'🎨',name:'Advanced Image Editor',cat:'Image',desc:'Crop, rotate, flip, filters, brightness, contrast, saturation, blur — then download.'},
+{id:'img-compress',icon:'🗜️',name:'Image Compressor',cat:'Image',desc:'Shrink JPG/PNG size with quality control. See how much you saved.'},
+{id:'img-resize',icon:'📐',name:'Image Resizer',cat:'Image',desc:'Resize any image to exact width and height in pixels.'},
+{id:'img-convert',icon:'🔄',name:'JPG / PNG / WebP Converter',cat:'Image',desc:'Convert images between JPG, PNG and WebP formats.'},
+{id:'palette-extract',icon:'🌈',name:'Color Palette Extractor',cat:'Image',desc:'Extract the main colors from any image as a palette.'},
+{id:'pdf-merge',icon:'📑',name:'PDF Merge',cat:'PDF',desc:'Combine multiple PDF files into one document.'},
+{id:'pdf-split',icon:'✂️',name:'PDF Split',cat:'PDF',desc:'Extract a page range from a PDF into a new file.'},
+{id:'img-to-pdf',icon:'🖼️',name:'Images to PDF',cat:'PDF',desc:'Turn JPG/PNG images into a single PDF document.'},
+{id:'qr',icon:'📱',name:'QR Code Generator',cat:'Generator',desc:'Create QR codes for links and text, download as PNG.'},
+{id:'password',icon:'🔐',name:'Password Generator',cat:'Generator',desc:'Strong random passwords with a live strength meter.'},
+{id:'uuid',icon:'🆔',name:'UUID Generator',cat:'Generator',desc:'Generate random UUID v4 identifiers in bulk.'},
+{id:'lorem',icon:'📝',name:'Lorem Ipsum Generator',cat:'Generator',desc:'Placeholder text in paragraphs, sentences or words.'},
+{id:'slug',icon:'🔗',name:'Slug Generator',cat:'Generator',desc:'Turn any title into a clean SEO-friendly URL slug.'},
+{id:'meta',icon:'🏷️',name:'Meta Tag Generator',cat:'Generator',desc:'SEO title, description and Open Graph tags as HTML code.'},
+{id:'word-count',icon:'🔢',name:'Word Counter',cat:'Text',desc:'Words, characters, sentences, paragraphs and reading time.'},
+{id:'char-count',icon:'🔡',name:'Character Counter',cat:'Text',desc:'Count characters with and without spaces, lines and more.'},
+{id:'case',icon:'Aa',name:'Case Converter',cat:'Text',desc:'UPPERCASE, lowercase, Title Case, Sentence case and more.'},
+{id:'dedup',icon:'🧹',name:'Remove Duplicate Lines',cat:'Text',desc:'Clean lists by removing repeated lines instantly.'},
+{id:'diff',icon:'🔍',name:'Text Diff Checker',cat:'Text',desc:'Compare two texts and highlight every difference.'},
+{id:'markdown',icon:'⬇️',name:'Markdown Editor',cat:'Text',desc:'Write Markdown with a live formatted preview.'},
+{id:'bmi',icon:'⚖️',name:'BMI Calculator',cat:'Calculator',desc:'Body Mass Index with health category and healthy range.'},
+{id:'age',icon:'🎂',name:'Age Calculator',cat:'Calculator',desc:'Exact age in years, months, days, hours and minutes.'},
+{id:'percent',icon:'%',name:'Percentage Calculator',cat:'Calculator',desc:'Percent of, increase, decrease and difference.'},
+{id:'emi',icon:'🏦',name:'EMI / Loan Calculator',cat:'Calculator',desc:'Monthly payment, total interest and full breakdown.'},
+{id:'compound',icon:'📈',name:'Compound Interest',cat:'Calculator',desc:'Grow savings with monthly deposits and compounding.'},
+{id:'gpa',icon:'🎓',name:'GPA Calculator',cat:'Calculator',desc:'Grade point average from subjects, grades and credits.'},
+{id:'aspect',icon:'🖥️',name:'Aspect Ratio Calculator',cat:'Calculator',desc:'Find missing width/height keeping the same ratio.'},
+{id:'unit',icon:'📏',name:'Unit Converter',cat:'Converter',desc:'Length, weight and temperature conversions.'},
+{id:'csv-json',icon:'🧾',name:'CSV to JSON Converter',cat:'Converter',desc:'Convert CSV data to clean JSON and back.'},
+{id:'json',icon:'{ }',name:'JSON Formatter',cat:'Developer',desc:'Format, validate and minify JSON code.'},
+{id:'base64',icon:'🔐',name:'Base64 Encode / Decode',cat:'Developer',desc:'Encode text to Base64 and decode it back.'},
+{id:'urlenc',icon:'🌐',name:'URL Encode / Decode',cat:'Developer',desc:'Encode and decode URL components safely.'},
+{id:'regex',icon:'🧪',name:'Regex Tester',cat:'Developer',desc:'Test regular expressions with live match highlighting.'},
+{id:'hash',icon:'#️⃣',name:'Hash Generator',cat:'Developer',desc:'SHA-1, SHA-256, SHA-384 and SHA-512 hashes.'},
+{id:'cron',icon:'⏰',name:'Cron Explainer',cat:'Developer',desc:'Understand cron expressions in plain English.'},
+{id:'subnet',icon:'🕸️',name:'Subnet / IP Calculator',cat:'Developer',desc:'Network address, broadcast, hosts and usable range.'},
+{id:'color',icon:'🎨',name:'Color Picker & Shades',cat:'Developer',desc:'Pick colors, get HEX/RGB/HSL and shade palettes.'},
+{id:'gradient',icon:'🌅',name:'Gradient Generator',cat:'Developer',desc:'Design CSS gradients and copy the code.'},
+{id:'shadow',icon:'🌫️',name:'Box-Shadow Generator',cat:'Developer',desc:'Visual CSS box-shadow builder with live preview.'},
+{id:'radius',icon:'⬜',name:'Border-Radius Generator',cat:'Developer',desc:'Playful blob shapes with CSS border-radius code.'},
+{id:'yt-thumb',icon:'▶️',name:'YouTube Thumbnail Downloader',cat:'Fun',desc:'Get any YouTube video thumbnail in all sizes.'},
+{id:'random',icon:'🎲',name:'Random Number Generator',cat:'Fun',desc:'Random numbers in any range, single or many.'},
+{id:'timer',icon:'⏱️',name:'Stopwatch & Timer',cat:'Fun',desc:'Precision stopwatch with laps plus countdown timer.'},
+{id:'pomodoro',icon:'🍅',name:'Pomodoro Timer',cat:'Fun',desc:'Focus timer: 25 minutes work, 5 minutes break.'},
+{id:'typing',icon:'⌨️',name:'Typing Speed Test',cat:'Fun',desc:'Measure your words per minute and accuracy.'}
+];
+const CATS=['All','Image','PDF','Text','Calculator','Converter','Generator','Developer','Fun'];
+const PALETTE=['linear-gradient(90deg,#ff2e9a,#ff6d00)','linear-gradient(90deg,#7c4dff,#448aff)','linear-gradient(90deg,#00bfa5,#64dd17)','linear-gradient(90deg,#ff9100,#ffd600)','linear-gradient(90deg,#00b0ff,#00e5ff)','linear-gradient(90deg,#d500f9,#ff4081)','linear-gradient(90deg,#00c853,#00bfa5)','linear-gradient(90deg,#ff3d00,#ff9100)','linear-gradient(90deg,#651fff,#d500f9)'];
+let activeCat='All';
+document.getElementById('cats').innerHTML=CATS.map((c,i)=>`<button class="cat${c==='All'?' active':''}" style="background:${PALETTE[i%PALETTE.length]}" onclick="setCat('${c}',this)">${c}</button>`).join('');
+function setCat(c,el){activeCat=c;document.querySelectorAll('.cat').forEach(b=>b.classList.toggle('active',b===el));renderCards();}
+function renderCards(){
+  const q=(document.getElementById('q').value||'').toLowerCase();
+  const list=TOOLS.filter(t=>(activeCat==='All'||t.cat===activeCat)&&(!q||t.name.toLowerCase().includes(q)||t.desc.toLowerCase().includes(q)||t.cat.toLowerCase().includes(q)));
+  document.getElementById('grid').innerHTML=list.length?list.map(t=>`
+   <article class="card" onclick="openTool('${t.id}')">
+    <div class="icon">${t.icon}</div><h3>${t.name}</h3><p>${t.desc}</p>
+    <span class="badge">${t.cat}</span></article>`).join('')
+   :'<p style="color:var(--muted)">No tools found. Try another search 🙂</p>';
+  TOOLS.forEach(t=>{const s=document.getElementById('tool-'+t.id);if(s)s.style.display=list.some(x=>x.id===t.id)?'block':'none';});
+}
+function openTool(id){const s=document.getElementById('tool-'+id);if(s){s.style.display='block';s.scrollIntoView({behavior:'smooth'});}}
+function toast(msg){let t=document.querySelector('.toast');if(!t){t=document.createElement('div');t.className='toast';document.body.appendChild(t);}t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1900);}
+function copyText(txt){if(!txt){toast('Nothing to copy');return;}navigator.clipboard.writeText(txt).then(()=>toast('Copied! ✅')).catch(()=>toast('Copy failed'));}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+function downloadBlob(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000);}
+function fmtBytes(b){if(b<1024)return b+' B';if(b<1048576)return (b/1024).toFixed(1)+' KB';return (b/1048576).toFixed(2)+' MB';}
+</script>
+<script>
+/* ============ Sections: Image + PDF ============ */
+const S={};
+S['img-editor']=`<h2>🎨 Advanced Image Editor</h2><p class="sub">Upload an image, then crop, rotate, flip and apply filters. Everything happens in your browser.</p>
+<div class="row"><input type="file" id="edFile" accept="image/*" onchange="edLoad(event)"></div>
+<canvas id="edCanvas" class="preview" style="display:none"></canvas>
+<div class="row">
+<label>Brightness <input type="range" id="edB" min="20" max="200" value="100" oninput="edDraw()"></label>
+<label>Contrast <input type="range" id="edC" min="20" max="200" value="100" oninput="edDraw()"></label>
+<label>Saturation <input type="range" id="edS" min="0" max="300" value="100" oninput="edDraw()"></label>
+<label>Blur <input type="range" id="edBlur" min="0" max="10" value="0" step="0.5" oninput="edDraw()"></label>
+<label>Grayscale <input type="range" id="edG" min="0" max="100" value="0" oninput="edDraw()"></label>
+<label>Sepia <input type="range" id="edSep" min="0" max="100" value="0" oninput="edDraw()"></label></div>
+<div class="row">
+<button class="btn alt" onclick="edRotate()">↻ Rotate 90°</button>
+<button class="btn alt" onclick="edFlip()">⇋ Flip Horizontal</button>
+<button class="btn alt" onclick="edCrop()">✂️ Crop Center Square</button>
+<button class="btn alt" onclick="edReset()">Reset</button>
+<button class="btn green" onclick="edDownload()">⬇ Download PNG</button></div>
+<div class="result" id="edInfo">Upload an image to start editing.</div>`;
+let edImg=null,edRot=0,edFlipX=1,edCropSq=false;
+function edLoad(e){const f=e.target.files[0];if(!f)return;const img=new Image();img.onload=()=>{edImg=img;edRot=0;edFlipX=1;edCropSq=false;edDraw();};img.src=URL.createObjectURL(f);}
+function edDraw(){if(!edImg)return;const c=document.getElementById('edCanvas');c.style.display='block';
+ let w=edImg.width,h=edImg.height;if(edCropSq){w=h=Math.min(w,h);}
+ const swap=edRot%180!==0;c.width=swap?h:w;c.height=swap?w:h;
+ const ctx=c.getContext('2d');ctx.filter=`brightness(${edB.value}%) contrast(${edC.value}%) saturate(${edS.value}%) blur(${edBlur.value}px) grayscale(${edG.value}%) sepia(${edSep.value}%)`;
+ ctx.save();ctx.translate(c.width/2,c.height/2);ctx.rotate(edRot*Math.PI/180);ctx.scale(edFlipX,1);
+ const sx=edCropSq?(edImg.width-w)/2:0,sy=edCropSq?(edImg.height-h)/2:0;
+ ctx.drawImage(edImg,sx,sy,w,h,-w/2,-h/2,w,h);ctx.restore();
+ document.getElementById('edInfo').innerHTML=`Size: <b>${c.width} × ${c.height}px</b> · Rotation ${edRot}°${edCropSq?' · Cropped square':''}`;}
+function edRotate(){edRot=(edRot+90)%360;edDraw();}
+function edFlip(){edFlipX*=-1;edDraw();}
+function edCrop(){edCropSq=!edCropSq;edDraw();}
+function edReset(){edRot=0;edFlipX=1;edCropSq=false;['edB','edC','edS'].forEach(i=>document.getElementById(i).value=100);['edBlur','edG','edSep'].forEach(i=>document.getElementById(i).value=0);edDraw();}
+function edDownload(){if(!edImg){toast('Upload an image first');return;}document.getElementById('edCanvas').toBlob(b=>downloadBlob(b,'toolhub-edited.png'),'image/png');}
+
+S['img-compress']=`<h2>🗜️ Image Compressor</h2><p class="sub">Reduce image file size while keeping good quality.</p>
+<div class="row"><input type="file" id="cpFile" accept="image/*" onchange="cpLoad(event)">
+<label>Quality <input type="range" id="cpQ" min="5" max="95" value="70" oninput="cpRun()"> <b id="cpQv">70%</b></label>
+<button class="btn green" onclick="cpDownload()">⬇ Download</button></div>
+<img id="cpImg" class="preview" style="display:none;max-height:340px">
+<div class="result" id="cpInfo">Upload an image to compress it.</div>`;
+let cpOriginal=null,cpBlob=null;
+function cpLoad(e){const f=e.target.files[0];if(!f)return;cpOriginal=f;const img=new Image();img.onload=()=>{cpOriginal.img=img;cpRun();};img.src=URL.createObjectURL(f);}
+function cpRun(){document.getElementById('cpQv').textContent=document.getElementById('cpQ').value+'%';
+ if(!cpOriginal||!cpOriginal.img)return;const img=cpOriginal.img;
+ const c=document.createElement('canvas');c.width=img.width;c.height=img.height;
+ c.getContext('2d').drawImage(img,0,0);
+ c.toBlob(b=>{cpBlob=b;const el=document.getElementById('cpImg');el.src=URL.createObjectURL(b);el.style.display='block';
+  const saved=Math.max(0,100-b.size/cpOriginal.size*100);
+  document.getElementById('cpInfo').innerHTML=`Original: <b>${fmtBytes(cpOriginal.size)}</b> → Compressed: <b>${fmtBytes(b.size)}</b> · Saved <b>${saved.toFixed(1)}%</b>`;},'image/jpeg',document.getElementById('cpQ').value/100);}
+function cpDownload(){if(!cpBlob){toast('Upload an image first');return;}downloadBlob(cpBlob,'toolhub-compressed.jpg');}
+
+S['img-resize']=`<h2>📐 Image Resizer</h2><p class="sub">Resize to exact pixel dimensions.</p>
+<div class="row"><input type="file" id="rsFile" accept="image/*" onchange="rsLoad(event)">
+<label>Width <input type="number" id="rsW" style="width:110px"></label>
+<label>Height <input type="number" id="rsH" style="width:110px"></label>
+<label><input type="checkbox" id="rsLock" checked> Keep ratio</label>
+<button class="btn" onclick="rsRun()">Resize</button>
+<button class="btn green" onclick="rsDownload()">⬇ Download</button></div>
+<img id="rsImg" class="preview" style="display:none;max-height:340px">
+<div class="result" id="rsInfo">Upload an image, set size, click Resize.</div>`;
+let rsOriginal=null,rsBlob=null;
+function rsLoad(e){const f=e.target.files[0];if(!f)return;const img=new Image();img.onload=()=>{rsOriginal=img;document.getElementById('rsW').value=img.width;document.getElementById('rsH').value=img.height;document.getElementById('rsInfo').innerHTML=`Original size: <b>${img.width} × ${img.height}px</b>`;};img.src=URL.createObjectURL(f);}
+document.addEventListener('input',e=>{if(!rsOriginal||!document.getElementById('rsLock').checked)return;
+ const r=rsOriginal.width/rsOriginal.height;
+ if(e.target.id==='rsW')document.getElementById('rsH').value=Math.round(e.target.value/r)||'';
+ if(e.target.id==='rsH')document.getElementById('rsW').value=Math.round(e.target.value*r)||'';});
+function rsRun(){if(!rsOriginal){toast('Upload an image first');return;}
+ const w=+document.getElementById('rsW').value,h=+document.getElementById('rsH').value;
+ if(!w||!h){toast('Enter width and height');return;}
+ const c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').drawImage(rsOriginal,0,0,w,h);
+ c.toBlob(b=>{rsBlob=b;const el=document.getElementById('rsImg');el.src=URL.createObjectURL(b);el.style.display='block';
+ document.getElementById('rsInfo').innerHTML=`New size: <b>${w} × ${h}px</b> · File: <b>${fmtBytes(b.size)}</b>`;},'image/png');}
+function rsDownload(){if(!rsBlob){toast('Resize first');return;}downloadBlob(rsBlob,'toolhub-resized.png');}
+
+S['img-convert']=`<h2>🔄 JPG / PNG / WebP Converter</h2><p class="sub">Convert any image to JPG, PNG or WebP.</p>
+<div class="row"><input type="file" id="cvFile" accept="image/*" onchange="cvLoad(event)">
+<label>Convert to <select id="cvFmt"><option value="image/jpeg">JPG</option><option value="image/png">PNG</option><option value="image/webp">WebP</option></select></label>
+<button class="btn" onclick="cvRun()">Convert</button>
+<button class="btn green" onclick="cvDownload()">⬇ Download</button></div>
+<img id="cvImg" class="preview" style="display:none;max-height:320px">
+<div class="result" id="cvInfo">Upload an image and choose a format.</div>`;
+let cvOriginal=null,cvBlob=null,cvExt='jpg';
+function cvLoad(e){const f=e.target.files[0];if(!f)return;const img=new Image();img.onload=()=>{cvOriginal=img;document.getElementById('cvInfo').innerHTML=`Loaded <b>${esc(f.name)}</b> (${img.width}×${img.height})`;};img.src=URL.createObjectURL(f);}
+function cvRun(){if(!cvOriginal){toast('Upload an image first');return;}
+ const fmt=document.getElementById('cvFmt').value;cvExt=fmt.split('/')[1].replace('jpeg','jpg');
+ const c=document.createElement('canvas');c.width=cvOriginal.width;c.height=cvOriginal.height;
+ const ctx=c.getContext('2d');if(fmt==='image/jpeg'){ctx.fillStyle='#fff';ctx.fillRect(0,0,c.width,c.height);}
+ ctx.drawImage(cvOriginal,0,0);
+ c.toBlob(b=>{if(!b){toast('Format not supported by browser');return;}cvBlob=b;
+ const el=document.getElementById('cvImg');el.src=URL.createObjectURL(b);el.style.display='block';
+ document.getElementById('cvInfo').innerHTML=`Converted to <b>${cvExt.toUpperCase()}</b> · ${fmtBytes(b.size)}`;},fmt,0.92);}
+function cvDownload(){if(!cvBlob){toast('Convert first');return;}downloadBlob(cvBlob,'toolhub-converted.'+cvExt);}
+
+S['palette-extract']=`<h2>🌈 Color Palette Extractor</h2><p class="sub">Upload an image and get its dominant colors. Click a color to copy its HEX.</p>
+<div class="row"><input type="file" accept="image/*" onchange="palExtract(event)"></div>
+<div class="row" id="palOut"></div>
+<div class="result" id="palInfo">Upload an image to extract its palette.</div>`;
+function palExtract(e){const f=e.target.files[0];if(!f)return;const img=new Image();
+ img.onload=()=>{const c=document.createElement('canvas');const S2=90;c.width=S2;c.height=Math.max(1,Math.round(S2*img.height/img.width));
+ const ctx=c.getContext('2d');ctx.drawImage(img,0,0,c.width,c.height);
+ const d=ctx.getImageData(0,0,c.width,c.height).data;const buckets={};
+ for(let i=0;i<d.length;i+=16){const r=d[i]>>5,g=d[i+1]>>5,b=d[i+2]>>5;const k=r+','+g+','+b;
+  if(!buckets[k])buckets[k]={n:0,r:0,g:0,b:0};const bk=buckets[k];bk.n++;bk.r+=d[i];bk.g+=d[i+1];bk.b+=d[i+2];}
+ const top=Object.values(buckets).sort((a,b)=>b.n-a.n).slice(0,8);
+ document.getElementById('palOut').innerHTML=top.map(bk=>{
+  const r=Math.round(bk.r/bk.n),g=Math.round(bk.g/bk.n),b=Math.round(bk.b/bk.n);
+  const hex='#'+[r,g,b].map(v=>v.toString(16).padStart(2,'0')).join('').toUpperCase();
+  return `<div class="swatch" style="background:${hex};color:#fff" onclick="copyText('${hex}')">${hex}</div>`;}).join('');
+ document.getElementById('palInfo').innerHTML='Palette extracted — click any color to copy.';};
+ img.src=URL.createObjectURL(f);}
+
+function pdfReady(){if(typeof PDFLib==='undefined'){toast('PDF library still loading / offline');return false;}return true;}
+S['pdf-merge']=`<h2>📑 PDF Merge</h2><p class="sub">Select 2 or more PDF files and combine them into one.</p>
+<div class="row"><input type="file" id="pmFiles" accept="application/pdf" multiple>
+<button class="btn" onclick="pdfMerge()">Merge PDFs</button></div>
+<div class="result" id="pmInfo">Choose PDF files to merge.</div>`;
+async function pdfMerge(){if(!pdfReady())return;const files=document.getElementById('pmFiles').files;
+ if(files.length<2){toast('Select at least 2 PDFs');return;}
+ try{const out=await PDFLib.PDFDocument.create();let pages=0;
+  for(const f of files){const doc=await PDFLib.PDFDocument.load(await f.arrayBuffer());
+   const copied=await out.copyPages(doc,doc.getPageIndices());copied.forEach(p=>out.addPage(p));pages+=doc.getPageCount();}
+  const bytes=await out.save();downloadBlob(new Blob([bytes],{type:'application/pdf'}),'toolhub-merged.pdf');
+  document.getElementById('pmInfo').innerHTML=`Merged <b>${files.length} files</b>, <b>${pages} pages</b> — download started ✅`;
+ }catch(err){document.getElementById('pmInfo').textContent='Error: '+err.message;}}
+
+S['pdf-split']=`<h2>✂️ PDF Split</h2><p class="sub">Extract pages from a PDF. Example range: 2-5 or single page: 3</p>
+<div class="row"><input type="file" id="psFile" accept="application/pdf" onchange="psInfo()">
+<label>Pages <input type="text" id="psRange" placeholder="e.g. 2-5" style="width:130px"></label>
+<button class="btn" onclick="pdfSplit()">Extract Pages</button></div>
+<div class="result" id="psInfo">Choose a PDF file.</div>`;
+async function psInfo(){if(!pdfReady())return;const f=document.getElementById('psFile').files[0];if(!f)return;
+ try{const doc=await PDFLib.PDFDocument.load(await f.arrayBuffer());
+ document.getElementById('psInfo').innerHTML=`<b>${esc(f.name)}</b> has <b>${doc.getPageCount()} pages</b>. Enter a range like 1-${doc.getPageCount()}.`;}
+ catch(e){document.getElementById('psInfo').textContent='Error: '+e.message;}}
+async function pdfSplit(){if(!pdfReady())return;const f=document.getElementById('psFile').files[0];
+ if(!f){toast('Choose a PDF first');return;}
+ const range=document.getElementById('psRange').value.trim();
+ try{const src=await PDFLib.PDFDocument.load(await f.arrayBuffer());const total=src.getPageCount();
+  let idx=[];const m=range.match(/^(\d+)\s*-\s*(\d+)$/);
+  if(m){for(let i=+m[1];i<=+m[2];i++)idx.push(i-1);}
+  else if(/^\d+$/.test(range))idx=[+range-1];
+  else{toast('Enter range like 2-5');return;}
+  idx=idx.filter(i=>i>=0&&i<total);if(!idx.length){toast('Pages out of range');return;}
+  const out=await PDFLib.PDFDocument.create();
+  const copied=await out.copyPages(src,idx);copied.forEach(p=>out.addPage(p));
+  downloadBlob(new Blob([await out.save()],{type:'application/pdf'}),'toolhub-split.pdf');
+  document.getElementById('psInfo').innerHTML=`Extracted <b>${idx.length} pages</b> — download started ✅`;
+ }catch(err){document.getElementById('psInfo').textContent='Error: '+err.message;}}
+
+S['img-to-pdf']=`<h2>🖼️ Images to PDF</h2><p class="sub">Select JPG/PNG images and turn them into one PDF (one image per page).</p>
+<div class="row"><input type="file" id="ipFiles" accept="image/jpeg,image/png" multiple>
+<button class="btn" onclick="imgToPdf()">Create PDF</button></div>
+<div class="result" id="ipInfo">Choose images to convert.</div>`;
+async function imgToPdf(){if(!pdfReady())return;const files=document.getElementById('ipFiles').files;
+ if(!files.length){toast('Select images first');return;}
+ try{const doc=await PDFLib.PDFDocument.create();
+  for(const f of files){const bytes=await f.arrayBuffer();
+   const img=f.type==='image/png'?await doc.embedPng(bytes):await doc.embedJpg(bytes);
+   const page=doc.addPage([img.width,img.height]);page.drawImage(img,{x:0,y:0,width:img.width,height:img.height});}
+  downloadBlob(new Blob([await doc.save()],{type:'application/pdf'}),'toolhub-images.pdf');
+  document.getElementById('ipInfo').innerHTML=`Created PDF with <b>${files.length} pages</b> — download started ✅`;
+ }catch(err){document.getElementById('ipInfo').textContent='Error: '+err.message;}}
+</script>
+<script>
+/* ============ Generators + Text ============ */
+S['qr']=`<h2>📱 QR Code Generator</h2><p class="sub">Enter a link or text and get a QR code instantly.</p>
+<div class="row"><input type="text" id="qrText" placeholder="https://example.com" style="flex:1;min-width:240px">
+<label>Size <select id="qrSize"><option>200</option><option selected>300</option><option>500</option><option>800</option></select></label>
+<button class="btn" onclick="qrGen()">Generate</button>
+<button class="btn green" onclick="qrDownload()">⬇ Download PNG</button></div>
+<img id="qrImg" class="preview" style="display:none;background:#fff;padding:12px">
+<div class="result" id="qrInfo">Enter text or a URL above.</div>`;
+function qrGen(){const t=document.getElementById('qrText').value.trim();if(!t){toast('Enter text or URL');return;}
+ const s=document.getElementById('qrSize').value;
+ const img=document.getElementById('qrImg');
+ img.src=`https://api.qrserver.com/v1/create-qr-code/?size=${s}x${s}&data=${encodeURIComponent(t)}`;
+ img.style.display='block';
+ document.getElementById('qrInfo').innerHTML=`QR code for: <b>${esc(t)}</b>`;}
+async function qrDownload(){const img=document.getElementById('qrImg');if(!img.src){toast('Generate first');return;}
+ try{const r=await fetch(img.src);downloadBlob(await r.blob(),'toolhub-qr.png');}
+ catch(e){window.open(img.src,'_blank');}}
+
+S['password']=`<h2>🔐 Password Generator</h2><p class="sub">Strong random passwords with a live strength meter. Generated locally, never sent anywhere.</p>
+<div class="row"><label>Length <input type="range" id="pwLen" min="6" max="64" value="16" oninput="pwGen()"> <b id="pwLenV">16</b></label></div>
+<div class="row">
+<label><input type="checkbox" id="pwUpper" checked onchange="pwGen()"> ABC</label>
+<label><input type="checkbox" id="pwLower" checked onchange="pwGen()"> abc</label>
+<label><input type="checkbox" id="pwNum" checked onchange="pwGen()"> 123</label>
+<label><input type="checkbox" id="pwSym" checked onchange="pwGen()"> #$&</label>
+<button class="btn" onclick="pwGen()">↻ Generate</button>
+<button class="btn green" onclick="copyText(document.getElementById('pwOut').textContent)">Copy</button></div>
+<div class="result big" id="pwOut" style="font-size:22px;letter-spacing:1px"></div>
+<div class="meter"><div id="pwMeter"></div></div>
+<div class="result" id="pwInfo"></div>`;
+function pwGen(){const len=+document.getElementById('pwLen').value;document.getElementById('pwLenV').textContent=len;
+ let pool='';if(pwUpper.checked)pool+='ABCDEFGHJKLMNPQRSTUVWXYZ';if(pwLower.checked)pool+='abcdefghijkmnpqrstuvwxyz';
+ if(pwNum.checked)pool+='23456789';if(pwSym.checked)pool+='!@#$%^&*()-_=+[]{}';
+ if(!pool){document.getElementById('pwOut').textContent='Select at least one option';return;}
+ const arr=new Uint32Array(len);crypto.getRandomValues(arr);
+ const pw=[...arr].map(n=>pool[n%pool.length]).join('');
+ document.getElementById('pwOut').textContent=pw;
+ const bits=Math.round(len*Math.log2(pool.length));
+ const pct=Math.min(100,bits/1.28);
+ const label=bits<40?'Weak 😟':bits<65?'Medium 🙂':bits<90?'Strong 💪':'Very Strong 🔒';
+ const color=bits<40?'#ff3d00':bits<65?'#ffc107':bits<90?'#00e676':'#00e5ff';
+ const m=document.getElementById('pwMeter');m.style.width=pct+'%';m.style.background=color;
+ document.getElementById('pwInfo').innerHTML=`Strength: <b>${label}</b> · Entropy ≈ <b>${bits} bits</b>`;}
+
+S['uuid']=`<h2>🆔 UUID Generator</h2><p class="sub">Random UUID v4 identifiers.</p>
+<div class="row"><label>How many <input type="number" id="uuidN" value="5" min="1" max="100" style="width:90px"></label>
+<button class="btn" onclick="uuidGen()">Generate</button>
+<button class="btn green" onclick="copyText(document.getElementById('uuidOut').textContent)">Copy All</button></div>
+<div class="result" id="uuidOut">Click Generate.</div>`;
+function uuidGen(){const n=Math.min(100,Math.max(1,+document.getElementById('uuidN').value||1));
+ document.getElementById('uuidOut').textContent=Array.from({length:n},()=>crypto.randomUUID()).join('\n');}
+
+S['lorem']=`<h2>📝 Lorem Ipsum Generator</h2><p class="sub">Placeholder text for designs and mockups.</p>
+<div class="row"><label>Amount <input type="number" id="loN" value="3" min="1" max="50" style="width:90px"></label>
+<select id="loType"><option value="p">Paragraphs</option><option value="s">Sentences</option><option value="w">Words</option></select>
+<button class="btn" onclick="loremGen()">Generate</button>
+<button class="btn green" onclick="copyText(document.getElementById('loOut').textContent)">Copy</button></div>
+<div class="result" id="loOut">Click Generate.</div>`;
+const LOREM='lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua enim ad minim veniam quis nostrud exercitation ullamco laboris nisi aliquip ex ea commodo consequat duis aute irure in reprehenderit voluptate velit esse cillum fugiat nulla pariatur'.split(' ');
+function loremWords(n){return Array.from({length:n},()=>LOREM[Math.floor(Math.random()*LOREM.length)]).join(' ');}
+function loremSent(){const s=loremWords(6+Math.floor(Math.random()*9));return s[0].toUpperCase()+s.slice(1)+'.';}
+function loremGen(){const n=Math.min(50,Math.max(1,+document.getElementById('loN').value||1));const t=document.getElementById('loType').value;
+ let out='';if(t==='w')out=loremWords(n);
+ else if(t==='s')out=Array.from({length:n},loremSent).join(' ');
+ else out=Array.from({length:n},()=>Array.from({length:4+Math.floor(Math.random()*3)},loremSent).join(' ')).join('\n\n');
+ document.getElementById('loOut').textContent=out;}
+
+S['slug']=`<h2>🔗 Slug Generator</h2><p class="sub">Turn a title into a clean, SEO-friendly URL slug.</p>
+<div class="row"><input type="text" id="slugIn" placeholder="10 Best Fashion Tips for Summer 2026!" style="flex:1;min-width:240px" oninput="slugGen()">
+<button class="btn green" onclick="copyText(document.getElementById('slugOut').textContent)">Copy</button></div>
+<div class="result big" id="slugOut" style="font-size:20px">your-slug-here</div>`;
+function slugGen(){const v=document.getElementById('slugIn').value;
+ document.getElementById('slugOut').textContent=v.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'')||'your-slug-here';}
+
+S['meta']=`<h2>🏷️ Meta Tag Generator</h2><p class="sub">Fill in your page details and copy ready-to-paste SEO meta tags.</p>
+<div class="row"><input type="text" id="mtTitle" placeholder="Page title" style="flex:1;min-width:220px"></div>
+<div class="row"><input type="text" id="mtDesc" placeholder="Meta description (150-160 characters)" style="flex:1;min-width:220px"></div>
+<div class="row"><input type="text" id="mtKeys" placeholder="keywords, comma, separated" style="flex:1;min-width:220px">
+<input type="text" id="mtUrl" placeholder="https://your-site.com/page" style="flex:1;min-width:220px"></div>
+<div class="row"><button class="btn" onclick="metaGen()">Generate Tags</button>
+<button class="btn green" onclick="copyText(document.getElementById('mtOut').textContent)">Copy Code</button></div>
+<div class="result" id="mtOut">Your meta tags will appear here.</div>`;
+function metaGen(){const t=mtTitle.value.trim()||'My Page',d=mtDesc.value.trim(),k=mtKeys.value.trim(),u=mtUrl.value.trim();
+ document.getElementById('mtOut').textContent=
+`<title>${t}</title>
+<meta name="description" content="${d}">
+<meta name="keywords" content="${k}">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="${t}">
+<meta property="og:description" content="${d}">
+<meta property="og:type" content="website">${u?`\n<meta property="og:url" content="${u}">\n<link rel="canonical" href="${u}">`:''}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${t}">
+<meta name="twitter:description" content="${d}">`;}
+
+/* Text tools */
+S['word-count']=`<h2>🔢 Word Counter</h2><p class="sub">Paste or type text — counts update live.</p>
+<textarea id="wcIn" placeholder="Type or paste your text here…" oninput="wcRun()"></textarea>
+<div class="result" id="wcOut">Words: <b>0</b></div>`;
+function wcRun(){const t=document.getElementById('wcIn').value;
+ const words=(t.match(/\S+/g)||[]).length,chars=t.length,noSpace=t.replace(/\s/g,'').length;
+ const sents=(t.match(/[.!?]+(\s|$)/g)||[]).length,paras=t.trim()?t.split(/\n\s*\n/).filter(x=>x.trim()).length:0;
+ const read=Math.max(0,Math.round(words/200*60));
+ document.getElementById('wcOut').innerHTML=`Words: <b>${words}</b> · Characters: <b>${chars}</b> · Without spaces: <b>${noSpace}</b> · Sentences: <b>${sents}</b> · Paragraphs: <b>${paras}</b> · Reading time: <b>${read<60?read+' sec':(read/60).toFixed(1)+' min'}</b>`;}
+
+S['char-count']=`<h2>🔡 Character Counter</h2><p class="sub">Detailed character statistics, live as you type.</p>
+<textarea id="ccIn" placeholder="Type or paste text…" oninput="ccRun()"></textarea>
+<div class="result" id="ccOut">Characters: <b>0</b></div>`;
+function ccRun(){const t=document.getElementById('ccIn').value;
+ document.getElementById('ccOut').innerHTML=
+ `Characters: <b>${t.length}</b> · Without spaces: <b>${t.replace(/\s/g,'').length}</b> · Letters: <b>${(t.match(/[a-zA-Z]/g)||[]).length}</b> · Digits: <b>${(t.match(/\d/g)||[]).length}</b> · Spaces: <b>${(t.match(/ /g)||[]).length}</b> · Lines: <b>${t?t.split('\n').length:0}</b>`;}
+
+S['case']=`<h2>Aa Case Converter</h2><p class="sub">Convert text between cases instantly.</p>
+<textarea id="caseIn" placeholder="Type or paste text…"></textarea>
+<div class="row">
+<button class="btn alt" onclick="caseRun('upper')">UPPERCASE</button>
+<button class="btn alt" onclick="caseRun('lower')">lowercase</button>
+<button class="btn alt" onclick="caseRun('title')">Title Case</button>
+<button class="btn alt" onclick="caseRun('sentence')">Sentence case</button>
+<button class="btn alt" onclick="caseRun('camel')">camelCase</button>
+<button class="btn alt" onclick="caseRun('snake')">snake_case</button>
+<button class="btn green" onclick="copyText(document.getElementById('caseOut').textContent)">Copy</button></div>
+<div class="result" id="caseOut">Result will appear here.</div>`;
+function caseRun(mode){const t=document.getElementById('caseIn').value;let out=t;
+ if(mode==='upper')out=t.toUpperCase();
+ else if(mode==='lower')out=t.toLowerCase();
+ else if(mode==='title')out=t.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase());
+ else if(mode==='sentence')out=t.toLowerCase().replace(/(^\s*\w|[.!?]\s*\w)/g,c=>c.toUpperCase());
+ else if(mode==='camel')out=t.toLowerCase().replace(/[^a-zA-Z0-9]+(.)/g,(m,c)=>c.toUpperCase()).replace(/^[A-Z]/,c=>c.toLowerCase());
+ else if(mode==='snake')out=t.trim().toLowerCase().replace(/[^a-zA-Z0-9]+/g,'_').replace(/^_+|_+$/g,'');
+ document.getElementById('caseOut').textContent=out||'Result will appear here.';}
+
+S['dedup']=`<h2>🧹 Remove Duplicate Lines</h2><p class="sub">Paste a list — repeated lines are removed, order is kept.</p>
+<textarea id="ddIn" placeholder="One item per line…"></textarea>
+<div class="row"><label><input type="checkbox" id="ddCase"> Ignore case</label>
+<label><input type="checkbox" id="ddTrim" checked> Trim spaces</label>
+<button class="btn" onclick="dedupRun()">Remove Duplicates</button>
+<button class="btn green" onclick="copyText(document.getElementById('ddOut').textContent)">Copy Result</button></div>
+<div class="result" id="ddOut">Result will appear here.</div>`;
+function dedupRun(){const lines=document.getElementById('ddIn').value.split('\n');
+ const seen=new Set(),out=[];
+ for(let line of lines){const key=(document.getElementById('ddTrim').checked?line.trim():line);
+  const k=document.getElementById('ddCase').checked?key.toLowerCase():key;
+  if(!seen.has(k)){seen.add(k);out.push(document.getElementById('ddTrim').checked?key:line);}}
+ document.getElementById('ddOut').textContent=out.join('\n')+
+  `\n\n— Removed ${lines.length-out.length} duplicate line(s), kept ${out.length}.`;}
+
+S['diff']=`<h2>🔍 Text Diff Checker</h2><p class="sub">Compare two texts word by word. <span class="diff-add">Added</span> and <span class="diff-del">removed</span> words are highlighted.</p>
+<div class="two"><textarea id="diffA" placeholder="Original text…"></textarea>
+<textarea id="diffB" placeholder="Changed text…"></textarea></div>
+<div class="row"><button class="btn" onclick="diffRun()">Compare</button></div>
+<div class="result" id="diffOut">Differences will appear here.</div>`;
+function diffRun(){const a=document.getElementById('diffA').value.split(/\s+/).filter(Boolean);
+ const b=document.getElementById('diffB').value.split(/\s+/).filter(Boolean);
+ if(!a.length&&!b.length){toast('Enter text in both boxes');return;}
+ const m=a.length,n=b.length;const dp=Array.from({length:m+1},()=>new Uint16Array(n+1));
+ for(let i=m-1;i>=0;i--)for(let j=n-1;j>=0;j--)dp[i][j]=a[i]===b[j]?dp[i+1][j+1]+1:Math.max(dp[i+1][j],dp[i][j+1]);
+ let i=0,j=0,html='',add=0,del=0;
+ while(i<m&&j<n){if(a[i]===b[j]){html+=esc(a[i])+' ';i++;j++;}
+  else if(dp[i+1][j]>=dp[i][j+1]){html+=`<span class="diff-del">${esc(a[i])}</span> `;i++;del++;}
+  else{html+=`<span class="diff-add">${esc(b[j])}</span> `;j++;add++;}}
+ while(i<m){html+=`<span class="diff-del">${esc(a[i++])}</span> `;del++;}
+ while(j<n){html+=`<span class="diff-add">${esc(b[j++])}</span> `;add++;}
+ document.getElementById('diffOut').innerHTML=html+`<br><br>Added: <b>${add}</b> · Removed: <b>${del}</b> · Similarity: <b>${m||n?Math.round(200*dp[0][0]/(m+n)):100}%</b>`;}
+
+S['markdown']=`<h2>⬇️ Markdown Editor</h2><p class="sub">Write Markdown on the left, see the formatted preview live. Supports headings, bold, italic, links, lists, code and quotes.</p>
+<div class="two"><textarea id="mdIn" oninput="mdRun()" placeholder="# Hello ToolHub&#10;&#10;This is **bold** and *italic*.&#10;&#10;- List item one&#10;- List item two"></textarea>
+<div class="md-preview" id="mdOut">Preview…</div></div>
+<div class="row"><button class="btn green" onclick="copyText(document.getElementById('mdOut').innerHTML)">Copy HTML</button></div>`;
+function mdRun(){let t=esc(document.getElementById('mdIn').value);
+ t=t.replace(/^### (.*)$/gm,'<h3>$1</h3>').replace(/^## (.*)$/gm,'<h2>$1</h2>').replace(/^# (.*)$/gm,'<h1>$1</h1>')
+ .replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\*(.+?)\*/g,'<em>$1</em>')
+ .replace(/`([^`]+)`/g,'<code>$1</code>')
+ .replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g,'<a href="$2" target="_blank" style="color:var(--cyan)">$1</a>')
+ .replace(/^&gt; (.*)$/gm,'<blockquote style="border-left:3px solid var(--pink);padding-left:12px;color:var(--muted)">$1</blockquote>')
+ .replace(/^- (.*)$/gm,'<li>$1</li>').replace(/(<li>.*<\/li>\n?)+/g,m=>'<ul style="padding-left:22px">'+m+'</ul>')
+ .replace(/\n{2,}/g,'</p><p>').replace(/\n/g,'<br>');
+ document.getElementById('mdOut').innerHTML=t?'<p>'+t+'</p>':'Preview…';}
+</script>
+<script>
+/* ============ Calculators + Converters ============ */
+S['bmi']=`<h2>⚖️ BMI Calculator</h2><p class="sub">Body Mass Index from height and weight.</p>
+<div class="row"><label>Height (cm) <input type="number" id="bmiH" placeholder="170" style="width:110px"></label>
+<label>Weight (kg) <input type="number" id="bmiW" placeholder="65" style="width:110px"></label>
+<button class="btn" onclick="bmiRun()">Calculate</button></div>
+<div class="result" id="bmiOut">Enter height and weight.</div>`;
+function bmiRun(){const h=+bmiH.value/100,w=+bmiW.value;if(!h||!w){toast('Enter height and weight');return;}
+ const bmi=w/(h*h);const cat=bmi<18.5?'Underweight':bmi<25?'Normal ✅':bmi<30?'Overweight':'Obese';
+ const lo=(18.5*h*h).toFixed(1),hi=(24.9*h*h).toFixed(1);
+ document.getElementById('bmiOut').innerHTML=`Your BMI: <span class="big">${bmi.toFixed(1)}</span> · Category: <b>${cat}</b><br>Healthy weight range for your height: <b>${lo} – ${hi} kg</b>`;}
+
+S['age']=`<h2>🎂 Age Calculator</h2><p class="sub">Exact age from your date of birth.</p>
+<div class="row"><label>Date of birth <input type="date" id="ageDob"></label>
+<button class="btn" onclick="ageRun()">Calculate Age</button></div>
+<div class="result" id="ageOut">Pick your date of birth.</div>`;
+function ageRun(){const v=document.getElementById('ageDob').value;if(!v){toast('Pick a date');return;}
+ const dob=new Date(v+'T00:00:00'),now=new Date();if(dob>now){toast('Date is in the future');return;}
+ let y=now.getFullYear()-dob.getFullYear(),m=now.getMonth()-dob.getMonth(),d=now.getDate()-dob.getDate();
+ if(d<0){m--;d+=new Date(now.getFullYear(),now.getMonth(),0).getDate();}
+ if(m<0){y--;m+=12;}
+ const days=Math.floor((now-dob)/86400000);
+ const next=new Date(now.getFullYear(),dob.getMonth(),dob.getDate());if(next<now)next.setFullYear(now.getFullYear()+1);
+ const toBday=Math.ceil((next-now)/86400000);
+ document.getElementById('ageOut').innerHTML=`Age: <span class="big">${y} years</span> <b>${m} months, ${d} days</b><br>Total: <b>${days.toLocaleString()} days</b> · <b>${(days*24).toLocaleString()} hours</b> · Next birthday in <b>${toBday} days</b> 🎉`;}
+
+S['percent']=`<h2>% Percentage Calculator</h2><p class="sub">Three quick percentage tools in one.</p>
+<div class="row"><label>What is <input type="number" id="pcA" style="width:90px" placeholder="15"> % of <input type="number" id="pcB" style="width:110px" placeholder="200"></label>
+<button class="btn alt" onclick="pcRun(1)">Calculate</button><b id="pcOut1"></b></div>
+<div class="row"><label><input type="number" id="pcC" style="width:110px" placeholder="50"> is what % of <input type="number" id="pcD" style="width:110px" placeholder="200"></label>
+<button class="btn alt" onclick="pcRun(2)">Calculate</button><b id="pcOut2"></b></div>
+<div class="row"><label>Change from <input type="number" id="pcE" style="width:110px" placeholder="80"> to <input type="number" id="pcF" style="width:110px" placeholder="100"></label>
+<button class="btn alt" onclick="pcRun(3)">Calculate</button><b id="pcOut3"></b></div>`;
+function pcRun(n){if(n===1){const a=+pcA.value,b=+pcB.value;pcOut1.textContent=(a*b/100).toLocaleString();}
+ if(n===2){const c=+pcC.value,d=+pcD.value;pcOut2.textContent=d?(c/d*100).toFixed(2)+'%':'—';}
+ if(n===3){const e=+pcE.value,f=+pcF.value;pcOut3.textContent=e?((f-e)/e*100).toFixed(2)+'% '+(f>=e?'increase 📈':'decrease 📉'):'—';}}
+
+S['emi']=`<h2>🏦 EMI / Loan Calculator</h2><p class="sub">Monthly installment for any loan.</p>
+<div class="row"><label>Loan amount <input type="number" id="emiP" placeholder="100000" style="width:140px"></label>
+<label>Interest % / year <input type="number" id="emiR" placeholder="10" step="0.1" style="width:110px"></label>
+<label>Years <input type="number" id="emiY" placeholder="5" style="width:90px"></label>
+<button class="btn" onclick="emiRun()">Calculate</button></div>
+<div class="result" id="emiOut">Enter loan details.</div>`;
+function emiRun(){const P=+emiP.value,r=+emiR.value/1200,n=+emiY.value*12;
+ if(!P||!n){toast('Enter amount and years');return;}
+ const emi=r===0?P/n:P*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1);
+ document.getElementById('emiOut').innerHTML=`Monthly EMI: <span class="big">${emi.toLocaleString(undefined,{maximumFractionDigits:0})}</span><br>Total payable: <b>${(emi*n).toLocaleString(undefined,{maximumFractionDigits:0})}</b> · Total interest: <b>${(emi*n-P).toLocaleString(undefined,{maximumFractionDigits:0})}</b> over <b>${n} months</b>`;}
+
+S['compound']=`<h2>📈 Compound Interest Calculator</h2><p class="sub">See how savings grow with monthly deposits.</p>
+<div class="row"><label>Starting amount <input type="number" id="ciP" placeholder="10000" style="width:130px"></label>
+<label>Monthly deposit <input type="number" id="ciM" placeholder="500" style="width:120px"></label>
+<label>Return % / year <input type="number" id="ciR" placeholder="8" step="0.1" style="width:110px"></label>
+<label>Years <input type="number" id="ciY" placeholder="10" style="width:90px"></label>
+<button class="btn" onclick="ciRun()">Calculate</button></div>
+<div class="result" id="ciOut">Enter your savings plan.</div>`;
+function ciRun(){let bal=+ciP.value||0;const m=+ciM.value||0,r=(+ciR.value||0)/1200,months=(+ciY.value||0)*12;
+ if(!months){toast('Enter years');return;}
+ let deposited=bal;for(let i=0;i<months;i++){bal=bal*(1+r)+m;deposited+=m;}
+ document.getElementById('ciOut').innerHTML=`Final amount: <span class="big">${bal.toLocaleString(undefined,{maximumFractionDigits:0})}</span><br>You deposited: <b>${deposited.toLocaleString(undefined,{maximumFractionDigits:0})}</b> · Interest earned: <b>${(bal-deposited).toLocaleString(undefined,{maximumFractionDigits:0})}</b>`;}
+
+S['gpa']=`<h2>🎓 GPA Calculator</h2><p class="sub">Add subjects with grade points (4.0 scale) and credit hours.</p>
+<div id="gpaRows"></div>
+<div class="row"><button class="btn alt" onclick="gpaAdd()">+ Add Subject</button>
+<button class="btn" onclick="gpaRun()">Calculate GPA</button></div>
+<div class="result" id="gpaOut">Add subjects and calculate.</div>`;
+function gpaAdd(){const d=document.createElement('div');d.className='row gpa-row';
+ d.innerHTML=`<input type="text" placeholder="Subject" style="width:170px">
+ <select class="gpa-g"><option value="4">A (4.0)</option><option value="3.7">A- (3.7)</option><option value="3.3">B+ (3.3)</option><option value="3">B (3.0)</option><option value="2.7">B- (2.7)</option><option value="2.3">C+ (2.3)</option><option value="2">C (2.0)</option><option value="1.7">C- (1.7)</option><option value="1">D (1.0)</option><option value="0">F (0)</option></select>
+ <label>Credits <input type="number" class="gpa-c" value="3" min="0" style="width:80px"></label>
+ <button class="btn alt" onclick="this.parentElement.remove()">✕</button>`;
+ document.getElementById('gpaRows').appendChild(d);}
+function gpaRun(){let pts=0,cr=0;document.querySelectorAll('.gpa-row').forEach(r=>{
+ const g=+r.querySelector('.gpa-g').value,c=+r.querySelector('.gpa-c').value||0;pts+=g*c;cr+=c;});
+ if(!cr){toast('Add at least one subject');return;}
+ document.getElementById('gpaOut').innerHTML=`Your GPA: <span class="big">${(pts/cr).toFixed(2)}</span> / 4.00 · Total credits: <b>${cr}</b>`;}
+
+S['aspect']=`<h2>🖥️ Aspect Ratio Calculator</h2><p class="sub">Enter original size and one new dimension — get the other.</p>
+<div class="row"><label>Original W <input type="number" id="arW" placeholder="1920" style="width:110px"></label>
+<label>H <input type="number" id="arH" placeholder="1080" style="width:110px"></label>
+<label>New W <input type="number" id="arNW" placeholder="1280" style="width:110px"></label>
+<label>or New H <input type="number" id="arNH" style="width:110px"></label>
+<button class="btn" onclick="arRun()">Calculate</button></div>
+<div class="result" id="arOut">Enter dimensions.</div>`;
+function gcd(a,b){return b?gcd(b,a%b):a;}
+function arRun(){const w=+arW.value,h=+arH.value;if(!w||!h){toast('Enter original size');return;}
+ const g=gcd(w,h);let msg=`Ratio: <b>${w/g}:${h/g}</b> (${(w/h).toFixed(3)}:1)`;
+ if(arNW.value)msg+=`<br>New size: <b>${arNW.value} × ${Math.round(arNW.value*h/w)}</b>`;
+ else if(arNH.value)msg+=`<br>New size: <b>${Math.round(arNH.value*w/h)} × ${arNH.value}</b>`;
+ document.getElementById('arOut').innerHTML=msg;}
+
+S['unit']=`<h2>📏 Unit Converter</h2><p class="sub">Length, weight and temperature.</p>
+<div class="row"><select id="ucType" onchange="ucFill()"><option value="len">Length</option><option value="wt">Weight</option><option value="temp">Temperature</option></select>
+<input type="number" id="ucVal" placeholder="Value" style="width:130px" oninput="ucRun()">
+<select id="ucFrom" onchange="ucRun()"></select><span>→</span><select id="ucTo" onchange="ucRun()"></select></div>
+<div class="result big" id="ucOut" style="font-size:24px">Result</div>`;
+const UNITS={len:{Meter:1,Kilometer:1000,Centimeter:.01,Millimeter:.001,Mile:1609.344,Yard:.9144,Foot:.3048,Inch:.0254},
+wt:{Kilogram:1,Gram:.001,'Metric Ton':1000,Pound:.453592,Ounce:.0283495}};
+function ucFill(){const t=document.getElementById('ucType').value;
+ const names=t==='temp'?['Celsius','Fahrenheit','Kelvin']:Object.keys(UNITS[t]);
+ const opts=names.map(n=>`<option>${n}</option>`).join('');
+ document.getElementById('ucFrom').innerHTML=opts;document.getElementById('ucTo').innerHTML=opts;
+ document.getElementById('ucTo').selectedIndex=1;ucRun();}
+function ucRun(){const t=document.getElementById('ucType').value,v=parseFloat(document.getElementById('ucVal').value);
+ const f=document.getElementById('ucFrom').value,to=document.getElementById('ucTo').value;
+ if(isNaN(v)){document.getElementById('ucOut').textContent='Result';return;}
+ let out;
+ if(t==='temp'){let c=f==='Celsius'?v:f==='Fahrenheit'?(v-32)*5/9:v-273.15;
+  out=to==='Celsius'?c:to==='Fahrenheit'?c*9/5+32:c+273.15;}
+ else out=v*UNITS[t][f]/UNITS[t][to];
+ document.getElementById('ucOut').textContent=`${v} ${f} = ${(+out.toFixed(6)).toLocaleString()} ${to}`;}
+
+S['csv-json']=`<h2>🧾 CSV to JSON Converter</h2><p class="sub">First row is treated as headers. Works both ways.</p>
+<textarea id="csvIn" placeholder="name,age,city&#10;Ali,25,Lahore&#10;Sara,30,Karachi"></textarea>
+<div class="row"><button class="btn" onclick="csvToJson()">CSV → JSON</button>
+<button class="btn alt" onclick="jsonToCsv()">JSON → CSV</button>
+<button class="btn green" onclick="copyText(document.getElementById('csvOut').textContent)">Copy Result</button></div>
+<div class="result" id="csvOut">Result will appear here.</div>`;
+function parseCsvLine(line){const out=[];let cur='',q=false;
+ for(let i=0;i<line.length;i++){const ch=line[i];
+  if(q){if(ch==='"'&&line[i+1]==='"'){cur+='"';i++;}else if(ch==='"')q=false;else cur+=ch;}
+  else if(ch==='"')q=true;else if(ch===','){out.push(cur);cur='';}else cur+=ch;}
+ out.push(cur);return out;}
+function csvToJson(){const lines=document.getElementById('csvIn').value.trim().split('\n').filter(l=>l.trim());
+ if(lines.length<2){toast('Enter CSV with header + rows');return;}
+ const head=parseCsvLine(lines[0]).map(h=>h.trim());
+ const rows=lines.slice(1).map(l=>{const vals=parseCsvLine(l);const o={};
+  head.forEach((h,i)=>{const v=(vals[i]||'').trim();o[h]=v!==''&&!isNaN(v)?+v:v;});return o;});
+ document.getElementById('csvOut').textContent=JSON.stringify(rows,null,2);}
+function jsonToCsv(){try{const data=JSON.parse(document.getElementById('csvIn').value);
+ if(!Array.isArray(data)||!data.length)throw new Error('JSON must be an array of objects');
+ const head=[...new Set(data.flatMap(o=>Object.keys(o)))];
+ const cell=v=>{const s=v==null?'':String(v);return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s;};
+ document.getElementById('csvOut').textContent=[head.join(','),...data.map(o=>head.map(h=>cell(o[h])).join(','))].join('\n');
+ }catch(e){document.getElementById('csvOut').textContent='Error: '+e.message;}}
+</script>
+<script>
+/* ============ Developer + Fun ============ */
+S['json']=`<h2>{ } JSON Formatter & Validator</h2><p class="sub">Format, validate or minify JSON.</p>
+<textarea id="jsIn" placeholder='{"name":"ToolHub","tools":30}'></textarea>
+<div class="row"><button class="btn" onclick="jsonRun('pretty')">Format</button>
+<button class="btn alt" onclick="jsonRun('min')">Minify</button>
+<button class="btn alt" onclick="jsonRun('check')">Validate</button>
+<button class="btn green" onclick="copyText(document.getElementById('jsOut').textContent)">Copy</button></div>
+<div class="result" id="jsOut">Result will appear here.</div>`;
+function jsonRun(mode){try{const data=JSON.parse(document.getElementById('jsIn').value);
+ document.getElementById('jsOut').textContent=mode==='check'?'✅ Valid JSON!':mode==='min'?JSON.stringify(data):JSON.stringify(data,null,2);
+ }catch(e){document.getElementById('jsOut').textContent='❌ Invalid JSON: '+e.message;}}
+
+S['base64']=`<h2>🔐 Base64 Encode / Decode</h2><p class="sub">Unicode-safe Base64 conversion.</p>
+<textarea id="b64In" placeholder="Type text here…"></textarea>
+<div class="row"><button class="btn" onclick="b64Run(true)">Encode →</button>
+<button class="btn alt" onclick="b64Run(false)">← Decode</button>
+<button class="btn green" onclick="copyText(document.getElementById('b64Out').textContent)">Copy</button></div>
+<div class="result" id="b64Out">Result will appear here.</div>`;
+function b64Run(enc){const t=document.getElementById('b64In').value;
+ try{document.getElementById('b64Out').textContent=enc
+  ?btoa(String.fromCharCode(...new TextEncoder().encode(t)))
+  :new TextDecoder().decode(Uint8Array.from(atob(t.trim()),c=>c.charCodeAt(0)));}
+ catch(e){document.getElementById('b64Out').textContent='Error: invalid input for '+(enc?'encoding':'decoding');}}
+
+S['urlenc']=`<h2>🌐 URL Encode / Decode</h2><p class="sub">Encode special characters for URLs, or decode them back.</p>
+<textarea id="urlIn" placeholder="https://example.com/search?q=hello world & more"></textarea>
+<div class="row"><button class="btn" onclick="urlRun(true)">Encode →</button>
+<button class="btn alt" onclick="urlRun(false)">← Decode</button>
+<button class="btn green" onclick="copyText(document.getElementById('urlOut').textContent)">Copy</button></div>
+<div class="result" id="urlOut">Result will appear here.</div>`;
+function urlRun(enc){const t=document.getElementById('urlIn').value;
+ try{document.getElementById('urlOut').textContent=enc?encodeURIComponent(t):decodeURIComponent(t);}
+ catch(e){document.getElementById('urlOut').textContent='Error: '+e.message;}}
+
+S['regex']=`<h2>🧪 Regex Tester</h2><p class="sub">Test a regular expression against text with live highlighting.</p>
+<div class="row"><span style="font-size:20px">/</span><input type="text" id="rxPat" placeholder="[A-Z][a-z]+" style="flex:1;min-width:200px" oninput="rxRun()">
+<span style="font-size:20px">/</span><input type="text" id="rxFlags" value="g" style="width:80px" oninput="rxRun()"></div>
+<textarea id="rxText" placeholder="Test text here…" oninput="rxRun()"></textarea>
+<div class="result" id="rxOut">Matches will be highlighted here.</div>`;
+function rxRun(){const pat=document.getElementById('rxPat').value,text=document.getElementById('rxText').value;
+ let flags=document.getElementById('rxFlags').value.replace(/[^gimsuy]/g,'');
+ if(!flags.includes('g'))flags+='g';
+ if(!pat||!text){document.getElementById('rxOut').textContent='Matches will be highlighted here.';return;}
+ try{const re=new RegExp(pat,flags);let count=0;
+  const html=esc(text).replace(new RegExp(esc(pat).replace(/&lt;/g,'<').replace(/&gt;/g,'>'),flags),
+   m=>{count++;return `<span class="diff-add">${m}</span>`;});
+  document.getElementById('rxOut').innerHTML=html+`<br><br><b>${count}</b> match(es) found.`;
+ }catch(e){document.getElementById('rxOut').textContent='Regex error: '+e.message;}}
+
+S['hash']=`<h2>#️⃣ Hash Generator</h2><p class="sub">SHA hashes using your browser's WebCrypto — computed locally.</p>
+<textarea id="hashIn" placeholder="Type text to hash…"></textarea>
+<div class="row"><button class="btn" onclick="hashRun()">Generate Hashes</button></div>
+<div class="result" id="hashOut">Hashes will appear here.</div>`;
+async function hashRun(){const t=document.getElementById('hashIn').value;
+ if(!t){toast('Enter text first');return;}
+ const data=new TextEncoder().encode(t);let out='';
+ for(const algo of['SHA-1','SHA-256','SHA-384','SHA-512']){
+  const buf=await crypto.subtle.digest(algo,data);
+  const hex=[...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,'0')).join('');
+  out+=`<b>${algo}:</b> ${hex}\n`;}
+ document.getElementById('hashOut').innerHTML=out;}
+
+S['cron']=`<h2>⏰ Cron Expression Explainer</h2><p class="sub">Understand a cron schedule in plain English. Format: minute hour day month weekday</p>
+<div class="row"><input type="text" id="cronIn" value="0 9 * * 1-5" style="flex:1;min-width:220px" oninput="cronRun()"></div>
+<div class="result" id="cronOut"></div>`;
+function cronPart(v,unit,names){if(v==='*')return 'every '+unit;
+ if(v.startsWith('*/'))return 'every '+v.slice(2)+' '+unit+'s';
+ if(v.includes('-')){const[a,b]=v.split('-');return unit+' '+(names?names[a]+' to '+names[b]:a+' to '+b);}
+ if(v.includes(','))return unit+'s '+v.split(',').map(x=>names?names[x]:x).join(', ');
+ return 'at '+unit+' '+(names?names[v]:v);}
+function cronRun(){const p=document.getElementById('cronIn').value.trim().split(/\s+/);
+ const out=document.getElementById('cronOut');
+ if(p.length!==5){out.textContent='Enter 5 fields: minute hour day-of-month month day-of-week (e.g. 0 9 * * 1-5)';return;}
+ const days={0:'Sunday',1:'Monday',2:'Tuesday',3:'Wednesday',4:'Thursday',5:'Friday',6:'Saturday',7:'Sunday'};
+ const months={1:'January',2:'February',3:'March',4:'April',5:'May',6:'June',7:'July',8:'August',9:'September',10:'October',11:'November',12:'December'};
+ let time='';
+ if(/^\d+$/.test(p[0])&&/^\d+$/.test(p[1]))time=`at <b>${p[1].padStart(2,'0')}:${p[0].padStart(2,'0')}</b>`;
+ else time=cronPart(p[0],'minute')+', '+cronPart(p[1],'hour');
+ out.innerHTML=`Runs ${time}, ${cronPart(p[2],'day of month')}, in ${p[3]==='*'?'every month':cronPart(p[3],'month',months)}, on ${p[4]==='*'?'every day of the week':cronPart(p[4],'day',days)}.`;}
+
+S['subnet']=`<h2>🕸️ Subnet / IP Calculator</h2><p class="sub">Enter an IPv4 address and CIDR prefix.</p>
+<div class="row"><input type="text" id="snIp" value="192.168.1.10" style="width:170px">
+<label>/ <input type="number" id="snCidr" value="24" min="0" max="32" style="width:80px"></label>
+<button class="btn" onclick="snRun()">Calculate</button></div>
+<div class="result" id="snOut">Result will appear here.</div>`;
+function snRun(){const parts=document.getElementById('snIp').value.trim().split('.').map(Number);
+ const cidr=+document.getElementById('snCidr').value;
+ if(parts.length!==4||parts.some(p=>isNaN(p)||p<0||p>255)||cidr<0||cidr>32){toast('Enter a valid IP and CIDR 0-32');return;}
+ const ip=parts.reduce((a,p)=>(a<<8)+p,0)>>>0;
+ const mask=cidr===0?0:(0xFFFFFFFF<<(32-cidr))>>>0;
+ const net=(ip&mask)>>>0,bcast=(net|(~mask>>>0))>>>0;
+ const fmt=n=>[24,16,8,0].map(s=>(n>>>s)&255).join('.');
+ const hosts=cidr>=31?Math.pow(2,32-cidr):Math.pow(2,32-cidr)-2;
+ document.getElementById('snOut').innerHTML=
+ `Network address: <b>${fmt(net)}</b><br>Broadcast: <b>${fmt(bcast)}</b><br>Subnet mask: <b>${fmt(mask)}</b><br>Usable hosts: <b>${hosts.toLocaleString()}</b><br>Usable range: <b>${cidr>=31?fmt(net):fmt(net+1)} – ${cidr>=31?fmt(bcast):fmt(bcast-1)}</b>`;}
+
+S['color']=`<h2>🎨 Color Picker & Shades</h2><p class="sub">Pick a color to get HEX, RGB, HSL and a shade palette. Click any swatch to copy.</p>
+<div class="row"><input type="color" id="colPick" value="#ff2e9a" style="width:90px;height:52px;padding:4px" oninput="colRun()">
+<input type="text" id="colHex" value="#FF2E9A" style="width:130px" onchange="colFromHex()"></div>
+<div class="result" id="colOut"></div>
+<div class="row" id="colShades" style="margin-top:14px"></div>`;
+function hexToRgb(h){h=h.replace('#','');if(h.length===3)h=h.split('').map(c=>c+c).join('');
+ const n=parseInt(h,16);return{r:(n>>16)&255,g:(n>>8)&255,b:n&255};}
+function rgbToHex(r,g,b){return '#'+[r,g,b].map(v=>Math.round(Math.max(0,Math.min(255,v))).toString(16).padStart(2,'0')).join('').toUpperCase();}
+function colFromHex(){let v=document.getElementById('colHex').value.trim();if(!v.startsWith('#'))v='#'+v;
+ if(/^#[0-9a-fA-F]{6}$/.test(v)){document.getElementById('colPick').value=v;colRun();}else toast('Enter HEX like #FF2E9A');}
+function colRun(){const hex=document.getElementById('colPick').value.toUpperCase();
+ document.getElementById('colHex').value=hex;
+ const{r,g,b}=hexToRgb(hex);
+ const mx=Math.max(r,g,b)/255,mn=Math.min(r,g,b)/255;let h=0;const l=(mx+mn)/2;
+ if(mx!==mn){const d=mx-mn;const R=r/255,G=g/255,B=b/255;
+  h=mx===R?(G-B)/d+(G<B?6:0):mx===G?(B-R)/d+2:(R-G)/d+4;h*=60;}
+ const s=mx===mn?0:(l>0.5?(mx-mn)/(2-mx-mn):(mx-mn)/(mx+mn));
+ document.getElementById('colOut').innerHTML=`HEX: <b>${hex}</b> · RGB: <b>rgb(${r}, ${g}, ${b})</b> · HSL: <b>hsl(${Math.round(h)}, ${Math.round(s*100)}%, ${Math.round(l*100)}%)</b>`;
+ let shades='';for(let i=-4;i<=4;i++){const f=i<0?1+i*0.16:1;const add=i>0?i*28:0;
+  const sh=rgbToHex(r*f+add,g*f+add,b*f+add);
+  shades+=`<div class="swatch" style="background:${sh};color:#fff" onclick="copyText('${sh}')">${sh}</div>`;}
+ document.getElementById('colShades').innerHTML=shades;}
+
+S['gradient']=`<h2>🌅 Gradient Generator</h2><p class="sub">Design a CSS gradient and copy the code.</p>
+<div class="row"><label>Color 1 <input type="color" id="gr1" value="#ff2e9a" style="width:70px;height:44px;padding:3px" oninput="grRun()"></label>
+<label>Color 2 <input type="color" id="gr2" value="#00b0ff" style="width:70px;height:44px;padding:3px" oninput="grRun()"></label>
+<label>Angle <input type="range" id="grAng" min="0" max="360" value="90" oninput="grRun()"> <b id="grAngV">90°</b></label>
+<button class="btn alt" onclick="grRandom()">🎲 Random</button>
+<button class="btn green" onclick="copyText(document.getElementById('grOut').textContent)">Copy CSS</button></div>
+<div id="grPrev" style="height:150px;border-radius:18px;border:1px solid rgba(255,255,255,.25)"></div>
+<div class="result" id="grOut"></div>`;
+function grRun(){const a=document.getElementById('grAng').value;document.getElementById('grAngV').textContent=a+'°';
+ const css=`background: linear-gradient(${a}deg, ${gr1.value}, ${gr2.value});`;
+ document.getElementById('grPrev').style.background=`linear-gradient(${a}deg, ${gr1.value}, ${gr2.value})`;
+ document.getElementById('grOut').textContent=css;}
+function grRandom(){const rc=()=>rgbToHex(Math.random()*255,Math.random()*255,Math.random()*255);
+ gr1.value=rc();gr2.value=rc();grAng.value=Math.floor(Math.random()*360);grRun();}
+
+S['shadow']=`<h2>🌫️ Box-Shadow Generator</h2><p class="sub">Build a CSS box-shadow visually.</p>
+<div class="row">
+<label>X <input type="range" id="shX" min="-50" max="50" value="0" oninput="shRun()"></label>
+<label>Y <input type="range" id="shY" min="-50" max="50" value="14" oninput="shRun()"></label>
+<label>Blur <input type="range" id="shB" min="0" max="90" value="34" oninput="shRun()"></label>
+<label>Spread <input type="range" id="shS" min="-20" max="40" value="0" oninput="shRun()"></label>
+<label>Color <input type="color" id="shCol" value="#ff2e9a" style="width:64px;height:42px;padding:3px" oninput="shRun()"></label>
+<label>Opacity <input type="range" id="shO" min="5" max="100" value="55" oninput="shRun()"></label>
+<button class="btn green" onclick="copyText(document.getElementById('shOut').textContent)">Copy CSS</button></div>
+<div style="display:flex;justify-content:center;padding:44px 0"><div id="shBox" style="width:190px;height:130px;border-radius:20px;background:linear-gradient(135deg,#7c4dff,#00b0ff);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:20px">ToolHub</div></div>
+<div class="result" id="shOut"></div>`;
+function shRun(){const{r,g,b}=hexToRgb(shCol.value);const a=(shO.value/100).toFixed(2);
+ const css=`box-shadow: ${shX.value}px ${shY.value}px ${shB.value}px ${shS.value}px rgba(${r}, ${g}, ${b}, ${a});`;
+ document.getElementById('shBox').style.boxShadow=css.replace('box-shadow: ','').replace(';','');
+ document.getElementById('shOut').textContent=css;}
+
+S['radius']=`<h2>⬜ Border-Radius Generator</h2><p class="sub">Create playful blob shapes with border-radius.</p>
+<div class="row">
+<label>Top-Left <input type="range" id="brTL" min="0" max="100" value="30" oninput="brRun()"></label>
+<label>Top-Right <input type="range" id="brTR" min="0" max="100" value="70" oninput="brRun()"></label>
+<label>Bottom-Right <input type="range" id="brBR" min="0" max="100" value="70" oninput="brRun()"></label>
+<label>Bottom-Left <input type="range" id="brBL" min="0" max="100" value="30" oninput="brRun()"></label>
+<button class="btn alt" onclick="brRandom()">🎲 Random Blob</button>
+<button class="btn green" onclick="copyText(document.getElementById('brOut').textContent)">Copy CSS</button></div>
+<div style="display:flex;justify-content:center;padding:34px 0"><div id="brBox" style="width:230px;height:230px;background:linear-gradient(135deg,#ff2e9a,#ff9100,#ffc107)"></div></div>
+<div class="result" id="brOut"></div>`;
+function brRun(){const v=`${brTL.value}% ${brTR.value}% ${brBR.value}% ${brBL.value}% / ${brBL.value}% ${brTL.value}% ${brTR.value}% ${brBR.value}%`;
+ document.getElementById('brBox').style.borderRadius=v;
+ document.getElementById('brOut').textContent='border-radius: '+v+';';}
+function brRandom(){[brTL,brTR,brBR,brBL].forEach(el=>el.value=15+Math.floor(Math.random()*70));brRun();}
+
+/* Fun */
+S['yt-thumb']=`<h2>▶️ YouTube Thumbnail Downloader</h2><p class="sub">Paste a YouTube video link and download its thumbnail in any size.</p>
+<div class="row"><input type="text" id="ytUrl" placeholder="https://www.youtube.com/watch?v=…" style="flex:1;min-width:240px">
+<button class="btn" onclick="ytRun()">Get Thumbnails</button></div>
+<div id="ytOut"></div>`;
+function ytRun(){const u=document.getElementById('ytUrl').value.trim();
+ const m=u.match(/(?:v=|youtu\.be\/|shorts\/|embed\/)([A-Za-z0-9_-]{11})/);
+ if(!m){toast('Paste a valid YouTube link');return;}
+ const id=m[1];const sizes=[['maxresdefault','HD 1280×720'],['sddefault','SD 640×480'],['hqdefault','HQ 480×360'],['mqdefault','MQ 320×180'],['default','Small 120×90']];
+ document.getElementById('ytOut').innerHTML=sizes.map(([s,label])=>{
+  const url=`https://i.ytimg.com/vi/${id}/${s}.jpg`;
+  return `<div class="result" style="text-align:center"><b>${label}</b><br><img src="${url}" class="preview" style="max-width:480px"><br><a class="btn green" style="display:inline-block;margin-top:12px" href="${url}" target="_blank" download>⬇ Open / Download</a></div>`;}).join('');}
+
+S['random']=`<h2>🎲 Random Number Generator</h2><p class="sub">Truly random numbers in any range.</p>
+<div class="row"><label>Min <input type="number" id="rnMin" value="1" style="width:110px"></label>
+<label>Max <input type="number" id="rnMax" value="100" style="width:110px"></label>
+<label>Count <input type="number" id="rnN" value="1" min="1" max="100" style="width:90px"></label>
+<button class="btn" onclick="rnRun()">Generate</button></div>
+<div class="result big" id="rnOut" style="text-align:center">🎲</div>`;
+function rnRun(){let min=+rnMin.value,max=+rnMax.value;const n=Math.min(100,Math.max(1,+rnN.value||1));
+ if(min>max)[min,max]=[max,min];
+ const nums=Array.from({length:n},()=>min+Math.floor(Math.random()*(max-min+1)));
+ document.getElementById('rnOut').textContent=nums.join('  ·  ');}
+
+S['timer']=`<h2>⏱️ Stopwatch & Countdown Timer</h2><p class="sub">Precision stopwatch with laps, plus a countdown with alarm beep.</p>
+<div class="result big" id="swDisp" style="text-align:center;font-size:44px">00:00.00</div>
+<div class="row" style="justify-content:center">
+<button class="btn" onclick="swToggle()" id="swBtn">▶ Start</button>
+<button class="btn alt" onclick="swLap()">Lap</button>
+<button class="btn alt" onclick="swReset()">Reset</button></div>
+<div class="result" id="swLaps" style="display:none"></div>
+<div class="row" style="margin-top:22px"><label>Countdown minutes <input type="number" id="cdMin" value="5" min="0" style="width:90px"></label>
+<label>seconds <input type="number" id="cdSec" value="0" min="0" max="59" style="width:90px"></label>
+<button class="btn" onclick="cdStart()">Start Countdown</button>
+<button class="btn alt" onclick="cdStop()">Stop</button></div>
+<div class="result big" id="cdDisp" style="text-align:center;font-size:36px">05:00</div>`;
+let swStart=0,swElapsed=0,swInt=null,swLaps=[];
+function swFmt(ms){const m=Math.floor(ms/60000),s=Math.floor(ms%60000/1000),c=Math.floor(ms%1000/10);
+ return String(m).padStart(2,'0')+':'+String(s).padStart(2,'0')+'.'+String(c).padStart(2,'0');}
+function swToggle(){const btn=document.getElementById('swBtn');
+ if(swInt){clearInterval(swInt);swInt=null;swElapsed+=Date.now()-swStart;btn.textContent='▶ Resume';}
+ else{swStart=Date.now();swInt=setInterval(()=>{document.getElementById('swDisp').textContent=swFmt(swElapsed+Date.now()-swStart);},31);btn.textContent='⏸ Pause';}}
+function swLap(){const cur=swElapsed+(swInt?Date.now()-swStart:0);if(!cur)return;
+ swLaps.push(cur);const el=document.getElementById('swLaps');el.style.display='block';
+ el.innerHTML=swLaps.map((l,i)=>`Lap ${i+1}: <b>${swFmt(l)}</b>`).join('<br>');}
+function swReset(){clearInterval(swInt);swInt=null;swElapsed=0;swLaps=[];
+ document.getElementById('swDisp').textContent='00:00.00';document.getElementById('swBtn').textContent='▶ Start';
+ document.getElementById('swLaps').style.display='none';}
+let cdInt=null;
+function cdStart(){cdStop();let total=(+cdMin.value||0)*60+(+cdSec.value||0);
+ if(!total){toast('Set a time first');return;}
+ const end=Date.now()+total*1000;
+ const tick=()=>{let left=Math.max(0,Math.round((end-Date.now())/1000));
+  document.getElementById('cdDisp').textContent=String(Math.floor(left/60)).padStart(2,'0')+':'+String(left%60).padStart(2,'0');
+  if(left<=0){cdStop();beep();toast('⏰ Time up!');}};
+ tick();cdInt=setInterval(tick,250);}
+function cdStop(){if(cdInt)clearInterval(cdInt);cdInt=null;}
+function beep(){try{const ctx=new(window.AudioContext||window.webkitAudioContext)();
+ [0,0.35,0.7].forEach(t=>{const o=ctx.createOscillator(),g=ctx.createGain();
+ o.frequency.value=880;o.connect(g);g.connect(ctx.destination);
+ g.gain.setValueAtTime(0.25,ctx.currentTime+t);g.gain.exponentialRampToValueAtTime(0.001,ctx.currentTime+t+0.3);
+ o.start(ctx.currentTime+t);o.stop(ctx.currentTime+t+0.32);});}catch(e){}}
+
+S['pomodoro']=`<h2>🍅 Pomodoro Focus Timer</h2><p class="sub">25 minutes of focus, then a 5 minute break. Stay productive!</p>
+<div class="result" id="poMode" style="text-align:center;font-weight:900;font-size:19px">🎯 Focus Time</div>
+<div class="result big" id="poDisp" style="text-align:center;font-size:52px">25:00</div>
+<div class="row" style="justify-content:center">
+<button class="btn" onclick="poToggle()" id="poBtn">▶ Start Focus</button>
+<button class="btn alt" onclick="poReset()">Reset</button></div>
+<div class="result" id="poInfo" style="text-align:center">Completed focus sessions: <b>0</b></div>`;
+let poInt=null,poLeft=25*60,poMode='focus',poSessions=0;
+function poShow(){document.getElementById('poDisp').textContent=String(Math.floor(poLeft/60)).padStart(2,'0')+':'+String(poLeft%60).padStart(2,'0');
+ document.getElementById('poMode').textContent=poMode==='focus'?'🎯 Focus Time':'☕ Break Time';}
+function poToggle(){const btn=document.getElementById('poBtn');
+ if(poInt){clearInterval(poInt);poInt=null;btn.textContent='▶ Resume';return;}
+ btn.textContent='⏸ Pause';
+ poInt=setInterval(()=>{poLeft--;if(poLeft<0){beep();
+   if(poMode==='focus'){poSessions++;poMode='break';poLeft=5*60;toast('☕ Break time!');}
+   else{poMode='focus';poLeft=25*60;toast('🎯 Back to focus!');}
+   document.getElementById('poInfo').innerHTML=`Completed focus sessions: <b>${poSessions}</b>`;}
+  poShow();},1000);}
+function poReset(){clearInterval(poInt);poInt=null;poMode='focus';poLeft=25*60;poShow();
+ document.getElementById('poBtn').textContent='▶ Start Focus';}
+
+S['typing']=`<h2>⌨️ Typing Speed Test</h2><p class="sub">Type the sentence below as fast and accurately as you can. Timer starts on your first keystroke.</p>
+<div class="result" id="tyText" style="font-size:18px;line-height:1.8"></div>
+<textarea id="tyIn" placeholder="Start typing here…" oninput="tyRun()"></textarea>
+<div class="row"><button class="btn alt" onclick="tyNew()">↻ New Sentence</button></div>
+<div class="result" id="tyOut">Your speed will appear here.</div>`;
+const TY_SENTENCES=[
+'The quick brown fox jumps over the lazy dog near the river bank.',
+'Technology has changed the way people learn work and communicate every day.',
+'A journey of a thousand miles begins with a single small step forward.',
+'Practice makes perfect when you type a little bit every single morning.',
+'Beautiful sunsets remind us that endings can also be truly wonderful.',
+'Success usually comes to those who are too busy to be looking for it.'];
+let tyTarget='',tyStart=null;
+function tyNew(){tyTarget=TY_SENTENCES[Math.floor(Math.random()*TY_SENTENCES.length)];
+ tyStart=null;document.getElementById('tyIn').value='';
+ document.getElementById('tyText').textContent=tyTarget;
+ document.getElementById('tyOut').textContent='Your speed will appear here.';}
+function tyRun(){const v=document.getElementById('tyIn').value;
+ if(v.length===1&&!tyStart)tyStart=Date.now();
+ if(!tyStart)return;
+ let correct=0;for(let i=0;i<v.length;i++)if(v[i]===tyTarget[i])correct++;
+ const mins=(Date.now()-tyStart)/60000;
+ const wpm=mins>0?Math.round((correct/5)/mins):0;
+ const acc=v.length?Math.round(correct/v.length*100):100;
+ const done=v.length>=tyTarget.length;
+ document.getElementById('tyOut').innerHTML=`Speed: <span class="big">${wpm} WPM</span> · Accuracy: <b>${acc}%</b>${done?' · ✅ Finished! Click New Sentence to try again.':''}`;}
+
+/* ============ Render all sections + init ============ */
+document.getElementById('tools').innerHTML=TOOLS.map(t=>
+ `<section class="tool" id="tool-${t.id}">${S[t.id]||''}</section>`).join('');
+renderCards();pwGen();uuidGen();loremGen();slugGen();cronRun();snRun();colRun();grRun();shRun();brRun();ucFill();tyNew();gpaAdd();gpaAdd();gpaAdd();
+</script>
+
+<div class="ad-slot"><div class="ad-box">ADVERTISEMENT<br><small>Paste your Adsterra / AdSense banner code here (728×90)</small></div></div>
+
+<section class="seo">
+<h2 class="sec-title">🛠️ Free Online Tools — <strong>Fast, Private &amp; No Sign-Up</strong></h2>
+<p><strong>ToolHub</strong> brings 30+ of the most useful <strong>free online tools</strong> together in one colorful place.
+Edit photos with our <strong>online image editor</strong>, shrink files with the <strong>image compressor</strong>, merge and split documents with our <strong>PDF tools</strong>,
+create <strong>QR codes</strong> and strong <strong>passwords</strong>, count words, calculate your <strong>BMI</strong>, loan <strong>EMI</strong> and compound interest,
+format <strong>JSON</strong>, test <strong>regular expressions</strong>, generate <strong>color palettes</strong> and CSS gradients, download <strong>YouTube thumbnails</strong>,
+and test your <strong>typing speed</strong> — all free, all instant, and all running privately in your browser with no uploads and no account needed.
+Bookmark ToolHub and use it every day for school, work, blogging and coding.</p>
+<h2 class="sec-title" style="margin-top:36px">❓ Frequently Asked <span>Questions</span></h2>
+<p><strong>Are the tools really free?</strong> Yes — every tool is 100% free with no limits and no sign-up.<br>
+<strong>Are my files uploaded?</strong> No. Images, PDFs and text are processed on your own device in the browser.<br>
+<strong>Does ToolHub work on mobile?</strong> Yes, every tool is mobile-friendly and works on phones, tablets and computers.</p>
+</section>
+
+<footer>
+<div class="foot">
+<div><h4>🛠️ ToolHub</h4><p>30+ free online tools for images, PDF, text, calculations and coding — fast, private and beautiful.</p></div>
+<div><h4>Popular Tools</h4>
+<a href="#tool-img-editor">Image Editor</a><a href="#tool-pdf-merge">PDF Merge</a>
+<a href="#tool-qr">QR Code Generator</a><a href="#tool-password">Password Generator</a>
+<a href="#tool-word-count">Word Counter</a><a href="#tool-typing">Typing Speed Test</a></div>
+<div><h4>Our Other Sites</h4>
+<a href="https://mmyousaf581.github.io/gamehub-play/" target="_blank" rel="noopener">🎮 GameHub Play — 2000+ Free Games</a>
+<a href="https://fashiontrendsstyledaily.blogspot.com/" target="_blank" rel="noopener">👗 Fashion Style Daily Blog</a></div>
+<div><h4>About</h4><p>ToolHub tools run entirely in your browser. Your files never leave your device.</p></div>
+</div>
+<div class="copy">© <span id="year"></span> ToolHub — Free Online Tools. Made with ❤️ for everyone.</div>
+</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
